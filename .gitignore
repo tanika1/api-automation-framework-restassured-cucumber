@@ -1,0 +1,14 @@
+target/
+.allure/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+extent-reports/
+.env
+*.log
+secrets.local.properties
+**/secrets.properties
+*.tmp
+*.bak

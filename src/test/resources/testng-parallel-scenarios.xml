@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Scenario-level parallel: local/manual use only when API quota allows -->
+<suite name="REST API BDD Suite - Parallel Scenarios" data-provider-thread-count="2" verbose="1">
+    <test name="Objects API Parallel Scenarios">
+        <classes>
+            <class name="runners.ParallelScenarioRunner"/>
+        </classes>
+    </test>
+</suite>

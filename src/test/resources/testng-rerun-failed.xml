@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Reruns scenarios captured in target/rerun/failed_scenarios.txt -->
+<suite name="REST API BDD Suite - Rerun Failed Scenarios" verbose="1">
+    <test name="Rerun Failed API Scenarios">
+        <classes>
+            <class name="runners.FailedScenariosRunner"/>
+        </classes>
+    </test>
+</suite>
